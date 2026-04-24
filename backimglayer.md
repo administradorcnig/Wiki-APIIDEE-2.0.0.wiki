@@ -135,9 +135,9 @@ URL_API?backimglayer=position*!collapsed*!collapsible*!order*!tooltip*!layerVisi
     </tr>
 </table>
 
-# Design Tokens (v2.0):
+# Personalización (Tokens):
 
-Este plugin hereda los colores definidos en **IDEE.config.token.activeTOKEN**. El color primary se aplica automáticamente a los bordes de selección de las miniaturas y botones de activación.
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
 
 ### Ejemplos de uso API-REST
 
