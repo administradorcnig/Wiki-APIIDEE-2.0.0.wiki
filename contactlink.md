@@ -9,7 +9,7 @@ Provee de enlaces a sitios, redes sociales y correo institucionales.
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Contactlink abierto](./src/facade/assets/images/contactlink-abierto.png)|![Contactlink cerrado](./src/facade/assets/images/contactlink-cerrado.png)|
+|![Contactlink abierto](images/contactlink-abierto.png)|![Contactlink cerrado](images/contactlink-cerrado.png)|
 
 # Dependencias
 

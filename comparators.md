@@ -10,7 +10,7 @@ Plugin que agrupa los diversos plugins comparadores en una misma herramienta.
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Comparador abierto](./src/facade/assets/images/comparador-abierto.png)|![Comparador cerrado](./src/facade/assets/images/comparador-cerrado.png)|
+|![Comparador abierto](images/comparador-abierto.png)|![Comparador cerrado](images/comparador-cerrado.png)|
 
 
 Los modos de comparación son: Cortina, "spy eye" y modo espejo.

@@ -11,7 +11,7 @@
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Infocoordinates abierto](./src/facade/assets/images/infocoordinates-abierto.png)|![Infocoordinates cerrado](./src/facade/assets/images/infocoordinates-cerrado.png)|
+|![Infocoordinates abierto](images/infocoordinates-abierto.png)|![Infocoordinates cerrado](images/infocoordinates-cerrado.png)|
 
 # Dependencias
 

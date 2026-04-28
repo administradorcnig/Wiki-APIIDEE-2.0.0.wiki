@@ -9,7 +9,7 @@ Plugin que permite la elección de la capa de fondo mediante la previsualizació
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Comparador abierto](./src/facade/assets/images/backimglayer-abierto.png)|![Comparador cerrado](./src/facade/assets/images/backimglayer-cerrado.png)|
+|![Comparador abierto](images/backimglayer-abierto.png)|![Comparador cerrado](images/backimglayer-cerrado.png)|
 
 # Dependencias
 Para que el plugin funcione correctamente es necesario importar las siguientes dependencias en el documento html:

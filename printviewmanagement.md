@@ -14,7 +14,7 @@ Plugin que permite utilizar diferentes herramientas de impresión.
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Printviewmanagement abierto](./src/facade/assets/images/printviewmanagement-abierto.png)|![Printviewmanagement cerrado](./src/facade/assets/images/printviewmanagement-cerrado.png)|
+|![Printviewmanagement abierto](images/printviewmanagement-abierto.png)|![Printviewmanagement cerrado](images/printviewmanagement-cerrado.png)|
 
 # Dependencias
 
