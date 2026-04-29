@@ -9,7 +9,7 @@ Plugin que permite la identificación de incidencias sobre la cartografía. El u
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Incicarto abierto](./src/facade/assets/images/incicarto-abierto.png)|![Incicarto cerrado](./src/facade/assets/images/incicarto-cerrado.png)|
+|![Incicarto abierto](images/incicarto-abierto.png)|![Incicarto cerrado](images/incicarto-cerrado.png)|
 
 
 # Dependencias
