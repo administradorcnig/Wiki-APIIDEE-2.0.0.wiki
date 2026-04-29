@@ -150,11 +150,11 @@ Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza pr
 ### Ejemplos de uso API-REST
 
 ```
-https://componentes.idee.es/api-idee/?contactlink=left*true*2*Contacta%20con%20nosotros*http://centrodedescargas.cnig.es/CentroDescargas/index.jsp*https://www.ign.es/web/comparador_pnoa/index.html*https://www.ign.es/3D-Stereo/*https://fototeca.cnig.es/*https://twitter.com/IGNSpain*https://www.instagram.com/ignspain/*https://www.facebook.com/IGNSpain/*https://www.pinterest.es/IGNSpain/*https://www.youtube.com/user/IGNSpain*mailto:consulta@cnig.es
+https://api-ideedes.grupotecopy.es/api-idee/?contactlink=left*true*2*Contacta%20con%20nosotros*http://centrodedescargas.cnig.es/CentroDescargas/index.jsp*https://www.ign.es/web/comparador_pnoa/index.html*https://www.ign.es/3D-Stereo/*https://fototeca.cnig.es/*https://twitter.com/IGNSpain*https://www.instagram.com/ignspain/*https://www.facebook.com/IGNSpain/*https://www.pinterest.es/IGNSpain/*https://www.youtube.com/user/IGNSpain*mailto:consulta@cnig.es
 ```
 
 ```
-https://componentes.idee.es/api-idee/?contactlink=right*true*0
+https://api-ideedes.grupotecopy.es/api-idee/?contactlink=right*true*0
 ```
 
 ### Ejemplos de uso API-REST en base64
