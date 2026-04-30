@@ -11,7 +11,7 @@
 
 |  Herramienta abierta  |
 |:----:|:----:|
-|![Mousesrs](./images/mousesrs.png)|
+|![Mousesrs](./images/mousesrs.jpg)|
 
 # Dependencias
 
