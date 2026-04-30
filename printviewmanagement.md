@@ -326,11 +326,11 @@ Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza pr
 ### Ejemplos de uso API-REST
 
 ```
-https://api-ideedes.grupotecopy.es/api-idee?printviewmanagement=right*false*0*Imprimir*2*true*true*true
+https://api-ideedes.grupotecopy.es/api-idee/?printviewmanagement=right*false*0*Imprimir*2*true*true*true
 ```
 
 ```
-https://api-ideedes.grupotecopy.es/api-idee?printviewmanagement=left*false*0*Imprimir*1*true*true*true
+https://api-ideedes.grupotecopy.es/api-idee/?printviewmanagement=left*false*0*Imprimir*1*true*true*true
 ```
 
 
