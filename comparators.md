@@ -131,6 +131,10 @@ Ctrl + Shift + Flecha hacia abajo: Disminuye el radio, si el radio llega al valo
   - controls: (Array de Strings) Define que controles tendrán los mapas.
   - plugins: (Array de Objetos) Define los plugins que tendrán los mapas. Es necesario tener el script del plugin en el html principal.
 
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 ## Ejemplo
 
 Insertar intervalos a través de servicios WMS. La URL en formato api-idee sigue la siguiente estructura:
@@ -348,10 +352,6 @@ URL_API?comparators=position*!collapsed*!order*!tooltip*!listlayers*! *!defaultC
         <td>Base64 ✔️ | Separador ❌</td>
     </tr>
 </table>
-
-# Personalización (Tokens):
-
-Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
 
 
 ### Ejemplos de uso API-REST

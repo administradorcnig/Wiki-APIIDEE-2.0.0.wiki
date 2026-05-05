@@ -58,6 +58,10 @@ El constructor se inicializa con un JSON con los siguientes atributos:
 - **youtube**: Indica la url al Youtube del CNIG. Por defecto: 'https://www.youtube.com/user/IGNSpain'
 - **mail**: Indica la url para escribir correo al CNIG. Por defecto: 'mailto:consulta@cnig.es'
 
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 # API-REST
 
 ```javascript
@@ -141,10 +145,6 @@ URL_API?contactlink=position*collapsed*order*tooltip*descargascnig*pnoa*visualiz
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
 </table>
-
-# Personalización (Tokens):
-
-Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
 
 
 ### Ejemplos de uso API-REST

@@ -54,6 +54,10 @@ El constructor se inicializa con un JSON con los siguientes atributos:
 - **helpUrl**: URL a la ayuda para el icono. Por defecto: 'https://www.ign.es/'
 - **outputDownloadFormat**: Indica el formato de salida del documento que se va a descargar. Se puede elegir entre 'txt' o 'csv'. Por defecto: txt.
 
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 # API-REST
 
 ```javascript
@@ -107,10 +111,6 @@ URL_API?infocoordinates=position*collapsed*order*tooltip*decimalGEOcoord*decimal
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
 </table>
-
-# Personalización (Tokens):
-
-Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
 
 
 ### Ejemplo de uso API-REST

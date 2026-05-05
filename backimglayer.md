@@ -61,6 +61,10 @@ El constructor se inicializa con un JSON con los siguientes atributos:
 - **titles**: (Cuando layerOpts no se define) Titulos de las capas separados por ','. Por defecto: 'Mapa,Hibrido'.
 - **layers**: (Cuando layerOpts no se define) Capas que se quieren cargar. Por defecto: ```WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*Mapa IGN*false*image/jpeg*false*false*true```
 
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 # API-REST
 
 ```javascript
@@ -134,10 +138,6 @@ URL_API?backimglayer=position*!collapsed*!collapsible*!order*!tooltip*!layerVisi
         <td>Base64 ✔️ | Separador ✔️</td>
     </tr>
 </table>
-
-# Personalización (Tokens):
-
-Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
 
 ### Ejemplos de uso API-REST
 

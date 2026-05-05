@@ -83,6 +83,10 @@ El constructor se inicializa con un JSON con los siguientes atributos:
   },
 ]
 ```
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 # API-REST
 
 ```javascript
