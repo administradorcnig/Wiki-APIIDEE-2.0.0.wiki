@@ -209,7 +209,7 @@ const map = IDEE.map({
 
 });
 
-const mp = IDEE.plugin.new StoryMap({
+const mp = IDEE.plugin.StoryMap({
   collapsed: false,
   position: 'right',
   tooltip: 'Tooltip Storymap',
