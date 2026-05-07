@@ -13,7 +13,7 @@ Plugin que permite utilizar diferentes herramientas de zoom.
 
 |  Herramienta abierta  |Herramienta cerrada
 |:----:|:----:|
-|![Viewmanagement abierto](./src/facade/assets/images/viewmanagement-abierto.png)|![Viewmanagement cerrado](./src/facade/assets/images/viewmanagement-cerrado.png)|
+|![Viewmanagement abierto](./images/viewmanagement-abierto.png)|![Viewmanagement cerrado](./images/viewmanagement-cerrado.png)|
 
 # Dependencias
 
@@ -48,10 +48,8 @@ El constructor se inicializa con un JSON con los siguientes atributos:
   - 'left' (LEFT) - A la izquierda.
   - 'right' (RIGHT) - A la derecha.
 - **collapsed**: Indica si el plugin viene colapsado de entrada (true/false). Por defecto: true.
-- **collapsible**: Indica si el plugin puede abrirse y cerrarse (true) o si permanece siempre abierto (false). Por defecto: true.
 - **order**: Determina la prioridad visual dentro del contenedor. Un valor más alto desplaza el botón hacia el final del flujo.
 - **tooltip**: Texto que se muestra al dejar el ratón encima del plugin. Por defecto: Gestión de la vista.
-- **isDraggable**: Permite mover el plugin por el mapa. Por defecto: false.
 - **predefinedZoom**: Indica si el control PredefinedZoom se añade al plugin (true/false). Por defecto: true (zoom a España). Para añadir los zooms deseados en los que se podrá centrar el mapa se seguirá el siguiente formato:
   ```javascript
   predefinedZoom: [{
@@ -69,10 +67,14 @@ El constructor se inicializa con un JSON con los siguientes atributos:
 - **viewhistory**: Indica si el control ViewHistory se añade al plugin (true/false). Por defecto: true.
 - **zoompanel**: Indica si el control ZoomPanel se añade al plugin (true/false). Por defecto: true.
 
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
 # API-REST
 
 ```javascript
-URL_API?viewmanagement=position*collapsed*collapsible*tooltip*isDraggable*predefinedZoom*zoomExtent*viewhistory*zoompanel
+URL_API?viewmanagement=position*collapsed*order*tooltip*predefinedZoom*zoomExtent*viewhistory*zoompanel
 ```
 
 <table>
@@ -84,11 +86,6 @@ URL_API?viewmanagement=position*collapsed*collapsible*tooltip*isDraggable*predef
   <tr>
     <td>position</td>
     <td>RIGHT/LEFT</td>
-    <td>Base64 ✔️ | Separador ✔️</td>
-  </tr>
-  <tr>
-    <td>collapsible</td>
-    <td>true/false</td>
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
   <tr>
@@ -104,11 +101,6 @@ URL_API?viewmanagement=position*collapsed*collapsible*tooltip*isDraggable*predef
   <tr>
     <td>tooltip</td>
     <td>tooltip</td>
-    <td>Base64 ✔️ | Separador ✔️</td>
-  </tr>
-  <tr>
-    <td>isDraggable</td>
-    <td>true/false</td>
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
   <tr>
@@ -137,11 +129,11 @@ URL_API?viewmanagement=position*collapsed*collapsible*tooltip*isDraggable*predef
 ### Ejemplos de uso API-REST
 
 ```
-https://componentes.idee.es/api-idee/?viewmanagement=TL*true*true*tooltip
+https://api-ideedes.grupotecopy.es/api-idee/?viewmanagement=left*true*1*tooltip
 ```
 
 ```
-https://componentes.idee.es/api-idee/?viewmanagement=TL*true*true*tooltip*true*false*true*true*false
+https://api-ideedes.grupotecopy.es/api-idee/?viewmanagement=left*true*1*tooltip*false*true*true*false
 ```
 
 ### Ejemplos de uso API-REST en base64
@@ -156,9 +148,9 @@ IDEE.utils.encodeBase64(obj_params);
 
 ```javascript
 {
-  position:'TL',
-  collapsible: true,
+  position:'left',
   collapsed: true,
+  order: 1,
   tooltip: 'Gestión de la vista',
   predefinedZoom: true,
   zoomExtent: false,
@@ -167,14 +159,14 @@ IDEE.utils.encodeBase64(obj_params);
 }
 ```
 ```
-https://componentes.idee.es/api-idee/?viewmanagement=base64=eyJwb3NpdGlvbiI6IlRMIiwiY29sbGFwc2libGUiOnRydWUsImNvbGxhcHNlZCI6dHJ1ZSwidG9vbHRpcCI6Ikdlc3Rpw7NuIGRlIGxhIHZpc3RhIiwicHJlZGVmaW5lZFpvb20iOnRydWUsInpvb21FeHRlbnQiOmZhbHNlLCJ2aWV3aGlzdG9yeSI6dHJ1ZSwiem9vbXBhbmVsIjp0cnVlfQ==
+https://api-ideedes.grupotecopy.es/api-idee/?viewmanagement=base64=eyJwb3NpdGlvbiI6ImxlZnQiLCJjb2xsYXBzZWQiOnRydWUsIm9yZGVyIjoxLCJ0b29sdGlwIjoiR2VzdGnDs24gZGUgbGEgdmlzdGEiLCJwcmVkZWZpbmVkWm9vbSI6dHJ1ZSwiem9vbUV4dGVudCI6ZmFsc2UsInZpZXdoaXN0b3J5Ijp0cnVlLCJ6b29tcGFuZWwiOnRydWV9
 ```
 
 
 2) Ejemplo de constructor del plugin:
 ```javascript
 {
-  position:'TL',
+  position:'left',
   tooltip: 'Gestión de la vista',
   predefinedZoom: [
     {name: 'zoom 1', center: [-428106.86611520057, 4334472.25393817], zoom: 4},
@@ -182,7 +174,7 @@ https://componentes.idee.es/api-idee/?viewmanagement=base64=eyJwb3NpdGlvbiI6IlRM
 }
 ```
 ```
-https://componentes.idee.es/api-idee/?viewmanagement=base64=eyJwb3NpdGlvbiI6IlRMIiwidG9vbHRpcCI6Ikdlc3Rpw7NuIGRlIGxhIHZpc3RhIiwicHJlZGVmaW5lZFpvb20iOlt7Im5hbWUiOiJ6b29tIDEiLCJjZW50ZXIiOlstNDI4MTA2Ljg2NjExNTIwMDU3LDQzMzQ0NzIuMjUzOTM4MTddLCJ6b29tIjo0fSx7Im5hbWUiOiJ6b29tIDIiLCJiYm94IjpbLTIzOTIxNzMuMjM3MiwzMDMzMDIxLjI4MjQsMTk2NjU3MS44NjM3LDY4MDY3NjguMTY0OF19XX0=
+https://api-ideedes.grupotecopy.es/api-idee/?viewmanagement=base64=eyJwb3NpdGlvbiI6ImxlZnQiLCJ0b29sdGlwIjoiR2VzdGnDs24gZGUgbGEgdmlzdGEiLCJwcmVkZWZpbmVkWm9vbSI6W3sibmFtZSI6Inpvb20gMSIsImNlbnRlciI6Wy00MjgxMDYuODY2MTE1MjAwNTcsNDMzNDQ3Mi4yNTM5MzgxN10sInpvb20iOjR9LHsibmFtZSI6Inpvb20gMiIsImJib3giOlstMjM5MjE3My4yMzcyLDMwMzMwMjEuMjgyNCwxOTY2NTcxLjg2MzcsNjgwNjc2OC4xNjQ4XX1dfQ==
 ```
 
 # Ejemplo de uso
@@ -193,8 +185,7 @@ const map = IDEE.map({
 });
 
 const mp = new IDEE.plugin.ViewManagement({
-  position: 'TL',
-  collapsible: true,
+  position: 'left',
   collapsed: true,
   predefinedZoom: [{
     name: 'zoom 1',
@@ -208,7 +199,6 @@ const mp = new IDEE.plugin.ViewManagement({
   zoomExtent: true,
   viewhistory: false,
   zoompanel: true,
-  isDraggable: false,
 });
 
 map.addPlugin(mp);
