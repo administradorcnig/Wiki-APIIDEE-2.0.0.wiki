@@ -284,7 +284,6 @@ const mp = new IDEE.plugin.Incicarto({
   collapsed: false,
   position: 'right',
   order: 1,
-  interfazmode:'both', //simple, advance, both
   buzones: [{
     name: 'Cartografía (MTN, BTN, RT, HY, Pob, BCN, Prvinciales, escalas pequeñas)',
     email: 'cartografia.ign@mitma.es',
