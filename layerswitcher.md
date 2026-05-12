@@ -79,6 +79,15 @@ Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza pr
 https://api-ideedes.grupotecopy.es/api-idee/?layerswitcher=position*collapsed*order*tooltip*isMoveLayers*modeSelectLayers*tools*http*https*showCatalog*useProxy*addLayers*statusLayers*displayLabel*useAttributions*precharged`;
 ```
 
+## Nueva metodología (v2.0): Clave=Valor
+Además del formato posicional tradicional separado por asteriscos (*), se ha habilitado el soporte para parámetros explícitos. Este formato es más robusto y no depende del orden de los atributos. Se ha utilizado el punto y coma (;) como separador interno de atributos y el asterisco (*) para separar el nombre del plugin de si configuración.
+
+**Ejemplo de uso:**
+```javascript
+https://api-ideedes.grupotecopy.es/api-idee/?plugins=layerswitcher*tooltip=Capas;position=right;collapsed=true;order=0;isMoveLayers=false;modeSelectLayers=eyes;tools=transparency,legend,zoom,information,style,delete;http=true;https=true;showCatalog=false;useProxy=true;displayLabel=false;addLayers=true;statusLayers=true;useAttributions=false
+```
+
+
 <table>
   <tr>
     <td>Parámetros</td>
