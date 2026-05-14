@@ -67,6 +67,7 @@ El listado de capas aparece al pulsar sobre el botón añadir (Listado de alguna
 - **useProxy**: Determina si se desea que las peticiones de red que se realizan en la extensión se realicen con el proxy o no. Por defecto: true.
 - **displayLabel**: Muestra la etiqueta del tipo del servicio si tiene valor true, en caso de tener valor false no la mostrará. Por defecto: false.
 - **addLayers**: Permite añadir la funcionalidad de añadir capas. Por defecto: true.
+- **useAttributions**: Muestra las atribuciones de las nuevas capas añadidas desde el catálogo o desde los servicios precargados. Es necesario haber instanciado e insertado el control 'attributions' en el mapa. Por defecto: false
 - **statusLayers**: Permite añadir la funcionalidad de mostrar/ocultar todas las capas. Por defecto: true.
 
 # Personalización (Tokens):
@@ -105,11 +106,6 @@ https://api-ideedes.grupotecopy.es/api-idee/?plugins=layerswitcher*tooltip=Capas
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
   <tr>
-    <td>collapsible</td>
-    <td>true/false</td>
-    <td>Base64 ✔️ | Separador ✔️</td>
-  </tr>
-  <tr>
     <td>order</td>
     <td>Número entero positivo</td>
     <td>Base64 ✔️  | Separador ✔️ </td>
@@ -119,12 +115,6 @@ https://api-ideedes.grupotecopy.es/api-idee/?plugins=layerswitcher*tooltip=Capas
     <td>tooltip</td>
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
-  <tr>
-    <td>isDraggable</td>
-    <td>true/false</td>
-    <td>Base64 ✔️ | Separador ✔️</td>
-  </tr>
-  <tr>
   <tr>
     <td>precharged</td>
     <td>Objeto</td>
@@ -172,6 +162,11 @@ https://api-ideedes.grupotecopy.es/api-idee/?plugins=layerswitcher*tooltip=Capas
   </tr>
   <tr>
     <td>addLayers</td>
+    <td>true/false</td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+  </tr>
+  <tr>
+    <td>useAttributions</td>
     <td>true/false</td>
     <td>Base64 ✔️ | Separador ✔️</td>
   </tr>
