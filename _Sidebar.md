@@ -111,6 +111,8 @@
 &nbsp;&nbsp;&nbsp;   [**2.8. Acceso librerías base**](2.8.-Acceso-librerías-base)  
 
 &nbsp;&nbsp;&nbsp;   [**2.9. Tokens de diseño**](2.9.-Tokens-de-diseño)  
+
+&nbsp;&nbsp;&nbsp;   [**2.10. posicionamiento de Plugins y Controles**](2.10.-posicionamiento-de-Plugins-y-Controles) 
      
      
 
