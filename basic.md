@@ -1,0 +1,192 @@
+<p align="center">
+  <img src="https://componentes.idee.es/estaticos/imagenes/logos/API_IDEE/API_2/API_2.svg" height="152" />
+</p>
+<h1 align="center"><strong>API IDEE</strong> <small>🔌 IDEE.plugin.Basic</small></h1>
+
+# Descripción
+
+Plugin básico que sirve como plantilla estructurada para la creación y desarrollo de otros nuevos plugins.
+
+# Dependencias
+
+Para que el plugin funcione correctamente es necesario importar las siguientes dependencias en el documento html:
+
+Para uso de implementación OpenLayers:
+- **basic.ol.min.js**
+- **basic.ol.min.css**
+
+Para uso de implementación Cesium:
+- **basic.cesium.min.js**
+- **basic.cesium.min.css**
+
+```html
+ <link href="https://componentes.idee.es/api-idee/plugins/basic/basic.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/basic/basic.ol.min.js"></script>
+```
+
+# Uso del histórico de versiones
+
+Existe un histórico de versiones de todos los plugins de API-IDEE en [api-idee-legacy](https://github.com/Desarrollos-IDEE/API-IDEE/tree/master/api-idee-legacy/plugins) para hacer uso de versiones anteriores.
+Ejemplo:
+```html
+ <link href="https://componentes.idee.es/api-idee/plugins/basic/basic-1.0.0.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/basic/basic-1.0.0.ol.min.js"></script>
+```
+
+# Parámetros
+
+El constructor se inicializa con un JSON con los siguientes atributos:
+
+- **position**: Indica la posición donde se mostrará el plugin.
+  - 'left': (top left) - Arriba a la izquierda.
+  - 'right': (top right) - Arriba a la derecha (por defecto).
+- **collapsed**: Indica si el plugin viene colapsado de entrada (true/false). Por defecto: true.
+- **order**: Determina la prioridad visual dentro del contenedor. Un valor más alto desplaza el botón hacia el final del flujo.
+- **tooltip**. Información emergente para mostrar en el tooltip del plugin (se muestra al dejar el ratón encima del plugin como información). Por defecto: 'Plantilla plugin'
+- **svgPath**: Ruta o definición del icono SVG personalizado que utilizará el botón del plugin.
+
+# Personalización (Tokens):
+
+Este plugin es compatible con el sistema global de Tokens de diseño. Utiliza principalmente el token primary para los bordes de selección y neutral para los fondos. Para más información sobre cómo cambiar estos colores, consulta la sección de [Tokens de diseño](2.9.-Tokens-de-diseño).
+
+# API-REST
+
+```javascript
+URL_API?basic=position*collapsed*order*tooltip*svgPath
+```
+
+<table>
+  <tr>
+    <th>Parámetros</th>
+    <th>Opciones/Descripción</th>
+    <th>Disponibilidad</th>
+  </tr>
+  <tr>
+    <td>position</td>
+    <td>TR/TL/BR/BL</td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+  </tr>
+  <tr>
+    <td>collapsed</td>
+    <td>true/false</td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+  </tr>
+  <tr>
+    <td>order</td>
+    <td>Número entero positivo</td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+    </tr>
+  <tr>
+    <td>tooltip</td>
+    <td>Valor a usar para mostrar en el tooltip del plugin</td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+  </tr>
+  <tr>
+    <td>svgPath</td>
+    <td></td>
+    <td>Base64 ✔️ | Separador ✔️</td>
+  </tr>
+</table>
+
+
+### Ejemplos de uso API-REST
+
+```
+https://api-ideedes.grupotecopy.es/api-idee/?basic=right*false*3*TOOLTIP
+```
+
+```
+https://api-ideedes.grupotecopy.es/api-idee/?basic=right*false*1
+```
+
+### Ejemplos de uso API-REST en base64
+
+Ejemplo del constructor:
+```javascript
+{
+  "position": "left",
+  "collapsed": true,
+  "order": 2,
+  "tooltip": "Plugin Base"
+}
+```
+```
+https://api-ideedes.grupotecopy.es/api-idee/?basic=base64=eyJwb3NpdGlvbiI6ImxlZnQiLCJjb2xsYXBzZWQiOnRydWUsIm9yZGVyIjoyLCJ0b29sdGlwIjoiUGx1Z2luIEJhc2UifQ==
+```
+
+
+# Ejemplo de uso
+
+```javascript
+const mp = new IDEE.plugin.Basic({
+  position: 'right',
+  collapsed: true,
+  order: 1,
+  tooltip: 'Plantilla plugin'
+});
+
+map.addPlugin(mp);
+```
+
+# 👨‍💻 Desarrollo
+
+Para el stack de desarrollo de este componente se ha utilizado
+
+* NodeJS Version: 14.16
+* NPM Version: 6.14.11
+* Entorno Windows.
+
+## 📐 Configuración del stack de desarrollo / *Work setup*
+
+
+### 🐑 Clonar el repositorio / *Cloning repository*
+
+Para descargar el repositorio en otro equipo lo clonamos:
+
+```bash
+git clone [URL del repositorio]
+```
+
+### 1️⃣ Instalación de dependencias / *Install Dependencies*
+
+```bash
+npm i
+```
+
+### 2️⃣ Arranque del servidor de desarrollo / *Run Application*
+
+```bash
+npm start:ol
+npm start:cesium
+```
+
+## 📂 Estructura del código / *Code scaffolding*
+
+```any
+/
+├── src 📦                  # Código fuente
+├── task 📁                 # EndPoints
+├── test 📁                 # Testing
+├── webpack-config 📁       # Webpack configs
+└── ...
+```
+## 📌 Metodologías y pautas de desarrollo / *Methodologies and Guidelines*
+
+Metodologías y herramientas usadas en el proyecto para garantizar el Quality Assurance Code (QAC)
+
+* ESLint
+  * [NPM ESLint](https://www.npmjs.com/package/eslint) \
+  * [NPM ESLint | Airbnb](https://www.npmjs.com/package/eslint-config-airbnb)
+
+## ⛽️ Revisión e instalación de dependencias / *Review and Update Dependencies*
+
+Para la revisión y actualización de las dependencias de los paquetes npm es necesario instalar de manera global el paquete/ módulo "npm-check-updates".
+
+```bash
+# Install and Run
+$npm i -g npm-check-updates
+$ncu
+```
+
+## Tabla de compatibilidad de versiones   
+[Consulta el api resourcePlugin](https://componentes.idee.es/api-idee/api/actions/resourcesPlugins?name=basic)
