@@ -144,7 +144,8 @@
 &nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-plugins)  
 &nbsp;  [**&#187; Tutorial desarrollo de plugins ya creados**](Tutorial-desarrollo-de-plugins-ya-creados)  
 &nbsp;  [**&#187; Tutorial desarrollo de nuevos plugins**](Tutorial-desarrollo-de-nuevos-plugins)  
-&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React) </br>
+&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)
+
 &nbsp;  [**> Guía para la creación de iconos en Cota**](https://github.com/administradorcnig/Wiki-APIIDEE-2.0.0/wiki/Gu%C3%ADa-para-la-creaci%C3%B3n-de-iconos-en-Cota) 
    
 &nbsp;  [**> Compilación proyecto API-IDEE**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Compilacion-API-IDEE)     
