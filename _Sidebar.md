@@ -29,16 +29,17 @@
           &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles)    
           &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)   
           &nbsp;&nbsp; &nbsp;   [**+ GeoTIFF**](GeoTIFF)      
-          &nbsp;&nbsp; &nbsp;   [**+ GeoPackageTile**](GeoPackageTile)      
-   <b><b><a href=2.1.1.4.-Capas-3D>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.3. Capas 3D</b>   
+          &nbsp;&nbsp; &nbsp;   [**+ GeoPackageTile**](GeoPackageTile) 
+   <b><b><a href=2.1.1.3.-Catálogos>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Catálogos</b>     
+   <b><b><a href=2.1.1.4.-Capas-3D>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas 3D</b>   
           &nbsp;&nbsp; &nbsp;   [**+ Terreno**](Terreno)   
           &nbsp;&nbsp; &nbsp;   [**+ 3DTiles**](3DTiles)   
           &nbsp;&nbsp; &nbsp; &nbsp;   [**+ info 3DTiles**](info3DTiles)  
-   <b><b><a href=2.1.1.5.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas rápidas</b>      
-   <b><b><a href=2.1.1.6.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Grupo de capas</b>      
-   <b><b><a href=2.1.1.7.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Secciones</b>      
-   <b><b><a href=2.1.1.8.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. GeoPackage</b><br>
-   <b><b><a href=2.1.1.9.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. Capas externas</b>
+   <b><b><a href=2.1.1.5.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Capas rápidas</b>      
+   <b><b><a href=2.1.1.6.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Grupo de capas</b>      
+   <b><b><a href=2.1.1.7.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. Secciones</b>      
+   <b><b><a href=2.1.1.8.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. GeoPackage</b><br>
+   <b><b><a href=2.1.1.9.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.9. Capas externas</b>
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
