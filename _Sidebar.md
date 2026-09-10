@@ -19,7 +19,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ MBTilesVector**](MBTilesVector)  
           &nbsp;&nbsp; &nbsp;   [**+ GenericVector**](GenericVector)    
           &nbsp;&nbsp; &nbsp;   [**+ MapLibre**](MapLibre)  
-   <b><b><a href=2.1.1.2.-Capas-ráster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas ráster</b>      
+   <b><b><a href=2.1.1.2.-Capas-ráster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas ráster</b>            
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMC**](WMC)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
@@ -30,7 +30,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)   
           &nbsp;&nbsp; &nbsp;   [**+ GeoTIFF**](GeoTIFF)      
           &nbsp;&nbsp; &nbsp;   [**+ GeoPackageTile**](GeoPackageTile) 
-   <b><b><a href=2.1.1.3.-Catálogos>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Catálogos</b>     
+   <b><b><a href=2.1.1.3.-Catálogos>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Catálogos</b>            
    <b><b><a href=2.1.1.4.-Capas-3D>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas 3D</b>   
           &nbsp;&nbsp; &nbsp;   [**+ Terreno**](Terreno)   
           &nbsp;&nbsp; &nbsp;   [**+ 3DTiles**](3DTiles)   
