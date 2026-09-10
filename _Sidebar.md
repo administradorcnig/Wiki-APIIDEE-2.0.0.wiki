@@ -41,7 +41,7 @@
    <b><b><a href=2.1.1.8.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. GeoPackage</b><br>
    <b><b><a href=2.1.1.9.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.9. Capas externas</b>
 
-&nbsp;&#9632; <b><a href=2.1.2.-Simbolización vectorial> 2.1.2. Simbolización vectorial</b>     
+&nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización vectorial</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.1.-Genérica#point)   
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.1.-Genérica#line)    
