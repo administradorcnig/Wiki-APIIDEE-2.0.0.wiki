@@ -1,4 +1,4 @@
-**KML** (**K**eyhole **IDEE**arkup **L**anguage). KML es un lenguaje de marcado basado en XML para representar datos geográficos en tres dimensiones. Fue desarrollado para ser manejado con Google Earth (originalmente Keyhole antes de ser adquirido por Google) y su gramática contiene muchas similitudes con la de GML.
+**KML** (**K**eyhole **M**arkup **L**anguage). KML es un lenguaje de marcado basado en XML para representar datos geográficos en tres dimensiones. Fue desarrollado para ser manejado con Google Earth (originalmente Keyhole antes de ser adquirido por Google) y su gramática contiene muchas similitudes con la de GML.
 
 Las fuentes de datos KML pueden ser estáticas o dinámicas
 * **estática**: fichero servido a través de un servidor de aplicaciones
