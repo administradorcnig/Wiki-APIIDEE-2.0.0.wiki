@@ -6,7 +6,7 @@
 
 1.- En el constructor del mapa:
 ```javascript
-const map = new M.map({
+const map = new IDEE.map({
   container:'map',
  layers: ['OSM', 'Tiles3D*MiCapa3d*https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json*ordesa*true*true'],
   bbox: [-0.7355528806601923, 42.449560192992536, 0.65672359242731, 42.78034148270665]
@@ -16,7 +16,7 @@ const map = new M.map({
 
 2.- Mediante los métodos addTiles3D/addLayers:
 ```javascript
-const tiles3d = new M.layer.Tiles3D({
+const tiles3d = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
@@ -51,7 +51,7 @@ Los parámetros del constructor de la capa son los siguientes:
 
 Ejemplo vendorOptions:
 ```javascript
-const tiles3d = new M.layer.Tiles3D({
+const tiles3d = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
@@ -62,7 +62,7 @@ const tiles3d = new M.layer.Tiles3D({
 
 ### Ejemplo completo de creación de capa Tiles3D:
 ```javascript
-const tiles3d_001 = new M.layer.Tiles3D({
+const tiles3d_001 = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
