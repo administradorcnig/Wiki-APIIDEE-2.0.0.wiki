@@ -11,7 +11,7 @@ A la hora de incluir iconos en la librería de iconos del sistema de diseño Cot
 
 ![alt text](https://componentes.idee.es/estaticos/imagenes/wiki/medidas.png)
 
-- El grosor del icono debe de ser, por norma general, de 1,5px.
+- El grosor del icono debe de ser, por norma general entorno a 1,4 px.
 - Los iconos son a línea, no va rellenos a no ser que sea explícitamente necesario.
 
 ![alt text](https://componentes.idee.es/estaticos/imagenes/wiki/relleno.png)
