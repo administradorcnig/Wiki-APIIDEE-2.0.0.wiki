@@ -128,7 +128,7 @@ const layer = new IDEE.layer.GeoTIFF({
   maxZoom: 13,
   convertToRGB: false,
   nodata: 0,
-  styles: new IDEE.style.Raster({
+  style: new IDEE.style.Raster({
     gamma: 0.5,
   }),
 }, {
