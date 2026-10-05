@@ -62,6 +62,8 @@
 
 &nbsp;&#9632; <b><a href=2.1.3.-Simbolizaci%C3%B3n-raster> 2.1.3. Simbolización ráster</b> 
 
+&nbsp;&#9632; <b><a href=2.1.4.-Simbolización 3DTile> 2.1.4. Simbolización 3DTile</b> 
+
 &nbsp;&#9632; <b><a href=2.1.5.-Filtros> 2.1.5. Filtros</b> 
 
 </details> 
