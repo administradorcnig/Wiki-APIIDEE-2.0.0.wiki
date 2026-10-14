@@ -84,6 +84,10 @@ Parámetros:
   * convertToRGB: Al leer archivos GeoTIFF con el fin de mostrarlos como imágenes RGB, si se configura esta opción como "true", se convertirán otros espacios de color (YCbCr, CMYK) a RGB. Si se configura la opción como "auto", las imágenes CMYK, YCbCr, CIELab e ICCLab se convertirán automáticamente a RGB.
   * nodata: Sobreescribe el parámetro nodata del dato original.
   * bands: Bandas a mostrar en forma de array y como número, si el array esta vacío muestra todas.
+  * min: El valor mínimo de los datos de las bandas. Si se proporciona un array, los valores corresponden a las bandas en el archivo (no el option bands)
+  * max: El valor máximo de los datos de las bandas. Si se proporciona un array, los valores corresponden a las bandas en el archivo (no el option bands)
+  * cacheSize: Tamaño de cache para las peticiones por partes de COG.
+  * blockSize: Tamaño de cada parte para las peticiones por partes de COG.
   * normalize: Normalización de los datos de banda para visualización (por defecto `true`).
   * opacity: Opacidad de capa, por defecto 1.
   * styles: Estilos de la capa (IDEE.style.Raster u objeto que se enviará internamente a vendorOptions).
