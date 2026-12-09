@@ -16,6 +16,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ KML**](KML)    
           &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)    
           &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)  
+          &nbsp;&nbsp; &nbsp;   [**+ DataIDEE**](DataIDEE)  
           &nbsp;&nbsp; &nbsp;   [**+ MBTilesVector**](MBTilesVector)  
           &nbsp;&nbsp; &nbsp;   [**+ GenericVector**](GenericVector)    
           &nbsp;&nbsp; &nbsp;   [**+ MapLibre**](MapLibre)  
