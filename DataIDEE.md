@@ -279,3 +279,4 @@ if (capacidades.create) {
 
 **API REST**
 El método `getRestLayer()` devuelve la cadena de la capa para la [API REST](../wiki/5.1.-Parametrización-API-REST), en formato clave=valor. Incluye los filtros (_filter_, _filterLang_ y _cql_), pero nunca las credenciales: ni el token de acceso ni el token de contexto.
+ 
