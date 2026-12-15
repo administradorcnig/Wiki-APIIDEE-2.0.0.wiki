@@ -79,6 +79,44 @@ new IDEE.layer.XYZ({}, {
   }),
 });
 ```
+
+## Configuración del parámetro extract
+Solo en capas **XYZ** admite la sintaxis avanzada descrita a continuación. 
+Cuando el mapa tiene activo el control GetFeatureInfo y la capa XYZ es visible, al hacer clic se consulta el píxel según el valor de `extract` si está activo.
+
+**Valores admitidos**
+| Valor | Comportamiento |
+|-------|----------------|
+| `false` (por defecto) | La capa no es consultable. |
+| `true` | Muestra **teselas** (Z/X/Y) y **colores** (RGBA + hexadecimal). No muestra elevación. |
+| `''` (cadena vacía) | Equivalente a `true`: teselas y colores. |
+| Cadena con opciones | Lista separada por comas, puntos y coma o espacios. Solo se muestran las opciones indicadas. |
+
+**Opciones de la cadena** (se pueden combinar)
+| Opción | Qué muestra |
+|--------|-------------|
+| `tiles` | Índice de tesela Z, X e Y en el punto clicado. |
+| `colors` | Color del píxel: rojo, verde, azul, alfa y valor hexadecimal. |
+| `elevation` | Elevación en metros, decodificada del RGB del píxel (formato Terrain RGB / MDT). Zoom mínimo de consulta por defecto: **15**. |
+| `elevation:N` | Igual que `elevation`, pero con zoom mínimo de consulta **N** (por ejemplo `elevation:16`). |
+
+**Elevación y zoom**
+- La elevación se calcula con la fórmula: `elevación = -10000 + ((R × 256² + G × 256 + B) × 0,1)` (metros).
+- Si el zoom del mapa es **menor** que el zoom mínimo de consulta (`15` o el valor de `elevation:N`), GetFeatureInfo lee la tesela a ese zoom mínimo en lugar del píxel renderizado a zoom bajo (mejor precisión en servicios MDT).
+- Si el píxel es transparente (alfa = 0), se indica que no hay dato de elevación.
+- Esta opción tiene sentido en servicios XYZ con elevación codificada en RGB (p. ej. MDT). En teselas solo ortográficas, el valor numérico no será una cota real.
+
+**Ejemplo**
+```javascript
+  // Elevación con zoom mínimo 16
+  new IDEE.layer.XYZ({
+    url: 'https://xyz-mdt.idee.es/1.0.0/raster-dem/{z}/{x}/{y}.png',
+    name: 'mdt',
+    extract: 'elevation:16',
+  });
+```
+
+
 ### Ejemplo completo de creación de capa XYZ:
 ```javascript
 const layer = new IDEE.layer.XYZ({
