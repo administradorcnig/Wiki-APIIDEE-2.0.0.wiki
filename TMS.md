@@ -45,6 +45,7 @@ Donde:
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
 * **tileSize**: Tamaño de la tesela. Por defecto 256.
+* **extract**: Indica si la capa es consultable. Por defecto falso.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
