@@ -1,4 +1,4 @@
-Las capas de tipo Vector son la base de todas las fuentes de datos vectoriales vectoriales, de esta capa heredan todas las capas vectoriales de la API-IDEE. **Contiene errores conceptuales que serán subsanados en siguientes versiones de API-IDEE**
+Las capas de tipo Vector son la base de todas las fuentes de datos vectoriales vectoriales, de esta capa heredan todas las capas vectoriales de la API-IDEE.
 ```JavaScript
 const capaVectorial = new IDEE.layer.Vector({ 
       name: 'capaVectorial',
@@ -42,7 +42,7 @@ capaVectorial.addFeatures([feature])
 
  ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
- ⚠️  Se asocia el Sistema de Coordenadas de Referencia del mapa a las geometrías de los objetos geográficos. **Esto será subsanado en versiones próximas de API-IDEE** debido a que es un gran error conceptual.
+ ⚠️  El Sistema de Coordenadas de Referencia del mapa determina el sistema utilizado para la visualización de los objetos geográficos, cuyas geometrías pueden estar definidas en un SCR diferente. Cuando ambos sistemas no coinciden, es necesario realizar la correspondiente transformación de coordenadas.
 
 Parámetros:
 * **name**: nombre de la capa.
