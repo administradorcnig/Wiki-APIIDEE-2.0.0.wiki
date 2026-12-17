@@ -104,7 +104,7 @@ Cuando el mapa tiene activo el control GetFeatureInfo y la capa XYZ es visible, 
 - La elevación se calcula con la fórmula: `elevación = -10000 + ((R × 256² + G × 256 + B) × 0,1)` (metros).
 - Si el zoom del mapa es **menor** que el zoom mínimo de consulta (`15` o el valor de `elevation:N`), GetFeatureInfo lee la tesela a ese zoom mínimo en lugar del píxel renderizado a zoom bajo (mejor precisión en servicios MDT).
 - Si el píxel es transparente (alfa = 0), se indica que no hay dato de elevación.
-- Esta opción tiene sentido en servicios XYZ con elevación codificada en RGB (p. ej. MDT). En teselas solo ortográficas, el valor numérico no será una cota real.
+- Esta opción tiene sentido en servicios XYZ con elevación codificada en RGB (p. ej. MDT). En teselas solo ortofotográficas, el valor numérico no será una cota real.
 
 **Ejemplo**
 ```javascript
