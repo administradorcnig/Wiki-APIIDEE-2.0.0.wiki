@@ -79,6 +79,14 @@ Los parámetros del constructor de la capa son los siguientes:
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas. 
+* **extract**: _Opcional_ Indica si la capa es consultable con el control getfeatureinfo, por defecto _verdadero_. También puede indicarse en **options**; si se indica en los dos sitios, prevalece el de este objeto.
+  * Las capas WMS cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+console.log(capa.isExtractable()); // true si la capa es consultable
+```
 * **mergeLayers**: '_false_' si se quieren añadir al mapa las capas de un mismo servicio por separado, '_true_' en caso contrario (sólo es válido para capas WMS_FULL). Por defecto, verdadero. 
 * **styles**: Nombre del estilo/Array de nombres de estilos. Por defecto vacío.
 * **sldVersion**: SLD_VERSION para pasar a los servicios. Por defecto `1.1.0`.
@@ -92,7 +100,8 @@ Los parámetros del constructor de la capa son los siguientes:
   * sldBody: Parámetros "ol.source.ImageWMS".
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
-  * queryable: Indica si la capa es consultable.
+  * extract: Indica si la capa es consultable.
+  * queryable: ⚠️ _Obsoleto_, usar **extract**. Se mantiene por compatibilidad y muestra un aviso en la consola.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
   * minScale: Escala mínima.
   > * Sin efecto sobre la implementación de CesiumJS
@@ -135,7 +144,7 @@ const layer = new IDEE.layer.WMS({
   tiled: false,
 }, {
   maxZoom: 10, // aplica nivel máximo de zoom aplicable a la capa
-  queryable: false // capa no consultable
+  extract: false // capa no consultable
 }, {
   opacity: 0.5, // aplica opacidad a la capa
   cql: "name_boundary LIKE '%Aragón%'",

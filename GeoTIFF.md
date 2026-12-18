@@ -72,6 +72,14 @@ Parámetros:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **projection**: Proyección de fuente.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.   
+* **extract**: _Opcional_ Indica si la capa es consultable con el control getfeatureinfo, por defecto _verdadero_. La consulta devuelve el valor de cada banda en el punto pulsado.
+  * Las capas GeoTIFF cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+console.log(capa.isExtractable()); // true si la capa es consultable
+```
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * predefinedStyles: Array de estilos IDEE.style.Raster, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.

@@ -45,6 +45,14 @@ Donde:
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa.  
+* **extract**: _Opcional_ Indica si la capa es consultable con el control getfeatureinfo, por defecto _verdadero_. También puede indicarse en **options**; si se indica en los dos sitios, prevalece el de **options**.
+  * Las capas WMTS cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+console.log(capa.isExtractable()); // true si la capa es consultable
+```
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
@@ -70,6 +78,8 @@ Donde:
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
+  * extract: Indica si la capa es consultable.
+  * queryable: ⚠️ _Obsoleto_, usar **extract**. Se mantiene por compatibilidad y muestra un aviso en la consola.
   * tileMatrixLabels: Lista de identificadores en TileMatrix para usar en solicitudes WMTS, uno por nivel de TileMatrix. 
   > * Solo disponible para la implementación de CesiumJS.
 

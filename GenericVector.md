@@ -86,7 +86,6 @@ console.log(capa.template); // muestra el estado de la propiedad
   > *  No disponible para la implementación de CesiumJS. 
   * maxZoom: Zoom máximo aplicable a la capa.
   > *  No disponible para la implementación de CesiumJS. 
-  * queryable: Indica si la capa es consultable.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
   * minScale: Escala mínima.
   > *  No disponible para la implementación de CesiumJS. 

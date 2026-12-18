@@ -37,7 +37,7 @@ Los parámetros del constructor de la capa son los siguientes:
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío.
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **isBase**: Este tipo de capa no podrá ser capa base.
-* **extract**: Opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
+* **extract**: Opcional, activa la consulta por click en el objeto geográfico, por defecto verdadero.
 * ** infoEventType**: Parametriza el método de activación del popup para obtener la información
    de un feature ('click' / 'hover'), por defecto 'click'.
 

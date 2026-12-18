@@ -45,7 +45,14 @@ Donde:
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
 * **tileSize**: Tamaño de la tesela. Por defecto 256.
-* **extract**: Indica si la capa es consultable. Por defecto falso.
+* **extract**: _Opcional_ Indica si la capa es consultable con el control getfeatureinfo, por defecto _falso_. La consulta muestra el índice de la tesela (z/x/y) y el color del píxel pulsado.
+  * Las capas TMS cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+console.log(capa.isExtractable()); // true si la capa es consultable
+```
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.

@@ -58,7 +58,9 @@ Parámetros:
   * sldBody: Parámetros "ol.source.ImageWMS".
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
-  * queryable: Indica si la capa es consultable.
+  * extract: Indica si la capa es consultable con el control getfeatureinfo, por defecto _verdadero_. Solo tiene efecto si la fuente es WMS o WMTS.
+    > * Las capas GenericRaster cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+  * queryable: ⚠️ _Obsoleto_, usar **extract**. Se mantiene por compatibilidad y muestra un aviso en la consola.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
       > * No disponible para la implementación de CesiumJS. 
   * minScale: Escala mínima.
@@ -99,7 +101,7 @@ const generic = new IDEE.layer.GenericRaster({
 // format: 'image/jpeg',
 // sldBody,
 // styles: 'municipios_transparente',
-// queryable: false,
+// extract: false,
 // minScale: 2000000,
 // maxScale: 7000000,
 // minResolution: 705.5551745557614,

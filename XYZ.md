@@ -49,6 +49,13 @@ Donde:
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
 * **tileSize**: Tamaño de la tesela.
 * **extract**: Indica si la capa es consultable. Por defecto falso. Tipo: `Boolean` o `String`. Consultar el apartado `Configuración del parámetro extract` para más información.
+  * Las capas XYZ cuentan con métodos get y set para modificar el extract y con el método isExtractable().
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+console.log(capa.isExtractable()); // true si la capa es consultable
+```
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
